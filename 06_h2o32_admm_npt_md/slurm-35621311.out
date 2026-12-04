@@ -1,0 +1,33 @@
+cpu-bind=MASK - n2lcn0141, task  0  0 [1880813]: mask 0x|BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+20:37:50 start w32_dzvp_sr_admm_npt_master
+20:37:50 start w32_dzvp_sr_admm_npt_pr
+20:37:50 start w32_tzv2p_admm_npt_master
+20:37:50 start w32_tzv2p_admm_npt_pr
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+[2026-12-04T20:37:58.032] error: *** STEP 35621311.2 ON n2lcn0141 CANCELLED AT 2026-12-04T20:37:58 DUE to SIGNAL Killed ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-04T20:37:58.035] error: *** STEP 35621311.1 ON n2lcn0141 CANCELLED AT 2026-12-04T20:37:58 DUE to SIGNAL Killed ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-04T20:37:58.035] error: *** STEP 35621311.0 ON n2lcn0141 CANCELLED AT 2026-12-04T20:37:58 DUE to SIGNAL Killed ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-04T20:37:58.036] error: *** STEP 35621311.3 ON n2lcn0141 CANCELLED AT 2026-12-04T20:37:58 DUE to SIGNAL Killed ***
+srun: error: n2lcn0141: task 0: Exited with exit code 1
+srun: Terminating StepId=35621311.2
+srun: error: n2lcn0141: tasks 1-7: Killed
+srun: error: n2lcn0141: task 0: Exited with exit code 1
+srun: error: n2lcn0141: task 0: Exited with exit code 1
+srun: Terminating StepId=35621311.1
+srun: Terminating StepId=35621311.3
+srun: error: n2lcn0141: tasks 1-7: Killed
+srun: error: n2lcn0141: tasks 1-7: Killed
+20:37:58 done w32_tzv2p_admm_npt_master
+srun: error: n2lcn0141: task 0: Exited with exit code 1
+srun: Terminating StepId=35621311.0
+srun: error: n2lcn0141: tasks 1-7: Killed
+20:37:58 done w32_dzvp_sr_admm_npt_pr
+20:37:58 done w32_tzv2p_admm_npt_pr
+20:37:58 done w32_dzvp_sr_admm_npt_master

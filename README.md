@@ -5,7 +5,7 @@ with the current CP2K master. Two builds were used: the current CP2K master at c
 of the pull request) and the pull request at commit `b9f14e059`, whose source files are identical to the head
 `11f21800e1` of the pull request. Both builds use the same toolchain (foss/2025b) and the same libraries and ran on
 Noctua 2 (PC2 Paderborn, 128 cores per node), always with the same number of MPI ranks and threads for both builds.
-In tests 01, 02, 03 and 05 the two builds ran on the same node at the same time; in test 04 every run had a node of
+In tests 01, 02, 03, 05 and 06 the two builds ran on the same node at the same time; in test 04 every run had a node of
 its own. Every run folder contains the input (`run.inp`) and the CP2K output
 (`run.out`); folder names ending in `_master` belong to the current CP2K master, those ending in `_pr` to the pull
 request. In all tables "current master" means the current CP2K master `4dee75566` and "PR" the pull request.
@@ -18,7 +18,7 @@ Forces are given in Ha/bohr (1 Ha/bohr = 51422 meV/Å), stress in bar, times in 
 | `03_h2o64_H2O-hyb_benchmark` | CP2K benchmark H2O-hyb (64 H2O), energy and forces |
 | `04_h2o64_rc_half_cell` | 64 H2O with the truncation radius equal to half the cell, energy and forces |
 | `05_h2o32_admm_nve_md` | 32 H2O, PBE0 with ADMM, NVE molecular dynamics |
-| `06_h2o32_admm_npt_md` | NPT MD with the analytical stress tensor: results follow |
+| `06_h2o32_admm_npt_md` | 32 H2O, PBE0 with ADMM, NPT molecular dynamics with the analytical stress tensor |
 
 ## 01_regtest_forces_stress
 
@@ -160,4 +160,38 @@ are computed again; the remaining iterations reuse the stored integrals.
 
 ## 06_h2o32_admm_npt_md
 
-NPT MD with the analytical stress tensor: results follow.
+**Test.** The MD of `05_h2o32_admm_nve_md` as NPT MD: ensemble `NPT_I`, 1 bar, barostat time constant 300 fs, CSVR
+thermostat with time constant 100 fs, `STRESS_TENSOR ANALYTICAL`; three steps of 0.5 fs after the initial SCF, 32 H2O,
+PBE0 with ADMM, R_c = 4.9 Å, `EPS_SCHWARZ 1.0E-10`, `EPS_SCHWARZ_FORCES` at its default 1e-8. 8 MPI ranks x 4 threads
+per run, all four runs at the same time on one node.
+
+**Rerun.** `LIST=list.txt sbatch -N 1 farm_admm.sbatch`; the numbers below are in `npt_timings.json`.
+
+| basis sets | code | MD step | SCF iterations | first SCF iteration (s) | whole SCF (s) |
+|---|---|---|---|---|---|
+| DZVP-MOLOPT-SR-GTH / admm-dzp | current master | 0 (initial SCF) | 61 | 65.0 | 393.4 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | current master | 1 | 6 | 61.5 | 88.9 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | current master | 2 | 5 | 61.2 | 83.5 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | current master | 3 | 5 | 61.1 | 83.4 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | PR | 0 (initial SCF) | 61 | 70.8 | 401.5 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | PR | 1 | 6 | 66.4 | 93.6 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | PR | 2 | 5 | 67.5 | 89.7 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | PR | 3 | 5 | 66.6 | 88.8 |
+| TZV2P-MOLOPT-GTH / admm-tzp | current master | 0 (initial SCF) | 87 | 192.2 | 1661.0 |
+| TZV2P-MOLOPT-GTH / admm-tzp | current master | 1 | 6 | 161.7 | 242.2 |
+| TZV2P-MOLOPT-GTH / admm-tzp | current master | 2 | 5 | 164.4 | 229.5 |
+| TZV2P-MOLOPT-GTH / admm-tzp | current master | 3 | 5 | 164.9 | 230.2 |
+| TZV2P-MOLOPT-GTH / admm-tzp | PR | 0 (initial SCF) | 87 | 207.6 | 1670.6 |
+| TZV2P-MOLOPT-GTH / admm-tzp | PR | 1 | 6 | 174.8 | 255.4 |
+| TZV2P-MOLOPT-GTH / admm-tzp | PR | 2 | 5 | 175.2 | 239.6 |
+| TZV2P-MOLOPT-GTH / admm-tzp | PR | 3 | 5 | 176.8 | 242.0 |
+
+| basis sets | code | whole run (s) | `integrate_four_center` (s) | `derivatives_four_center`, 4 force and stress evaluations (s) | mean MD step: SCF + derivatives (s) |
+|---|---|---|---|---|---|
+| DZVP-MOLOPT-SR-GTH / admm-dzp | current master | 883.2 | 593.3 | 205.7 | 136.7 |
+| DZVP-MOLOPT-SR-GTH / admm-dzp | PR | 835.5 | 614.6 | 129.7 | 123.1 |
+| TZV2P-MOLOPT-GTH / admm-tzp | current master | 2898.6 | 1934.2 | 430.5 | 341.6 |
+| TZV2P-MOLOPT-GTH / admm-tzp | PR | 2786.3 | 1975.7 | 268.9 | 312.9 |
+
+With the stress tensor an MD step is 10 % (DZVP-MOLOPT-SR-GTH) and 8 % (TZV2P-MOLOPT-GTH) faster with the pull
+request: the derivative integrals are 1.6 times faster, the integrals in the SCF about 8 % slower.

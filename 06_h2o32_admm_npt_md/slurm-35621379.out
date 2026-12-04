@@ -1,0 +1,13 @@
+cpu-bind=MASK - n2lcn0141, task  0  0 [1882430]: mask 0x|BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+20:39:47 start w32_dzvp_sr_admm_npt_master
+20:39:47 start w32_dzvp_sr_admm_npt_pr
+20:39:47 start w32_tzv2p_admm_npt_master
+20:39:47 start w32_tzv2p_admm_npt_pr
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+srun: Job step's --cpus-per-task value exceeds that of job (4 > 1). Job step may never run.
+20:53:49 done w32_dzvp_sr_admm_npt_pr
+20:54:35 done w32_dzvp_sr_admm_npt_master
+21:26:18 done w32_tzv2p_admm_npt_pr
+21:28:10 done w32_tzv2p_admm_npt_master
