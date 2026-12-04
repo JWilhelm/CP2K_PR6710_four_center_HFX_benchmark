@@ -1,0 +1,90 @@
+[
+ {
+  "basis": "dzvp_sr",
+  "ref_master_vs_pr_force": 1.000000013351432e-10,
+  "default_master": {
+   "total": 451.691,
+   "fock": 333.13,
+   "deriv": 52.594,
+   "nscf": 61,
+   "energy": -550.7098766873718,
+   "stress": 40601.4469735,
+   "force_err": 2.1629999999439598e-08,
+   "stress_err": 0.007613400004629511
+  },
+  "default_pr": {
+   "total": 435.47,
+   "fock": 337.417,
+   "deriv": 33.829,
+   "nscf": 61,
+   "energy": -550.7098766873722,
+   "stress": 40601.4311384,
+   "force_err": 1.361500000000241e-07,
+   "stress_err": -0.00822169999446487
+  },
+  "tightforce_master": {
+   "total": 599.872,
+   "fock": 332.274,
+   "deriv": 200.872,
+   "nscf": 61,
+   "energy": -550.7098766873697,
+   "stress": 40601.4393601,
+   "force_err": 0.0,
+   "stress_err": 0.0
+  },
+  "tightforce_pr": {
+   "total": 497.622,
+   "fock": 336.442,
+   "deriv": 99.467,
+   "nscf": 61,
+   "energy": -550.7098766873692,
+   "stress": 40601.4393636,
+   "force_err": 1.000000013351432e-10,
+   "stress_err": 3.5000048228539526e-06
+  }
+ },
+ {
+  "basis": "tzv2p",
+  "ref_master_vs_pr_force": 1.000000013351432e-10,
+  "default_master": {
+   "total": 1928.621,
+   "fock": 1341.871,
+   "deriv": 124.845,
+   "nscf": 87,
+   "energy": -550.9210430523729,
+   "stress": 36134.3645871,
+   "force_err": 3.188000000011598e-08,
+   "stress_err": -0.015860700004850514
+  },
+  "default_pr": {
+   "total": 1908.046,
+   "fock": 1367.051,
+   "deriv": 79.425,
+   "nscf": 87,
+   "energy": -550.9210430524884,
+   "stress": 36134.3623428,
+   "force_err": 1.672199999996904e-07,
+   "stress_err": -0.01810500000283355
+  },
+  "tightforce_master": {
+   "total": 2322.037,
+   "fock": 1344.385,
+   "deriv": 517.442,
+   "nscf": 87,
+   "energy": -550.9210430524352,
+   "stress": 36134.3804478,
+   "force_err": 0.0,
+   "stress_err": 0.0
+  },
+  "tightforce_pr": {
+   "total": 2070.426,
+   "fock": 1361.997,
+   "deriv": 252.25,
+   "nscf": 87,
+   "energy": -550.9210430524781,
+   "stress": 36134.3804498,
+   "force_err": 1.000000013351432e-10,
+   "stress_err": 2.0000006770715117e-06
+  }
+ }
+]

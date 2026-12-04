@@ -1,0 +1,116 @@
+[
+ {
+  "basis": "dzvp_sr",
+  "default_master": {
+   "total": 86.716,
+   "fock": 69.82,
+   "force_part": 2.8589999999999947,
+   "nscf": 31,
+   "images": 27,
+   "energy": -1101.4262453842712,
+   "force_err": 0.0015958308000000006
+  },
+  "default_pr": {
+   "total": 88.989,
+   "fock": 71.792,
+   "force_part": 2.896000000000001,
+   "nscf": 31,
+   "images": 27,
+   "energy": -1101.4262453842714,
+   "force_err": 0.0015958308000000006
+  },
+  "force6_master": {
+   "total": 89.538,
+   "fock": 71.131,
+   "force_part": 3.9539999999999935,
+   "nscf": 31,
+   "images": 27,
+   "energy": -1101.4262453842712,
+   "force_err": 4.794689999999824e-05
+  },
+  "force6_pr": {
+   "total": 89.806,
+   "fock": 70.821,
+   "force_part": 4.165000000000006,
+   "nscf": 31,
+   "images": 27,
+   "energy": -1101.4262453842714,
+   "force_err": 5.738030000000151e-05
+  },
+  "tightforce_master": {
+   "total": 106.22,
+   "fock": 70.61,
+   "force_part": 21.337999999999994,
+   "nscf": 31,
+   "images": 27,
+   "energy": -1101.4262453842712,
+   "force_err": 0.0
+  },
+  "tightforce_pr": {
+   "total": 108.369,
+   "fock": 71.737,
+   "force_part": 22.043000000000006,
+   "nscf": 31,
+   "images": 27,
+   "energy": -1101.4262453842712,
+   "force_err": 6.259999999966293e-08
+  }
+ },
+ {
+  "basis": "tzv2p",
+  "default_master": {
+   "total": 282.434,
+   "fock": 210.574,
+   "force_part": 9.40300000000002,
+   "nscf": 32,
+   "images": 27,
+   "energy": -1101.8414672842525,
+   "force_err": 0.0034127806000000017
+  },
+  "default_pr": {
+   "total": 291.622,
+   "fock": 219.65,
+   "force_part": 9.444999999999993,
+   "nscf": 32,
+   "images": 27,
+   "energy": -1101.8414672842525,
+   "force_err": 0.0034127806000000017
+  },
+  "force6_master": {
+   "total": 287.265,
+   "fock": 213.86,
+   "force_part": 10.795999999999992,
+   "nscf": 32,
+   "images": 27,
+   "energy": -1101.8414672842523,
+   "force_err": 6.797730000000085e-05
+  },
+  "force6_pr": {
+   "total": 289.978,
+   "fock": 215.98,
+   "force_part": 11.183999999999969,
+   "nscf": 32,
+   "images": 27,
+   "energy": -1101.8414672842528,
+   "force_err": 8.19409000000007e-05
+  },
+  "tightforce_master": {
+   "total": 321.658,
+   "fock": 211.664,
+   "force_part": 46.64299999999997,
+   "nscf": 32,
+   "images": 27,
+   "energy": -1101.8414672842525,
+   "force_err": 0.0
+  },
+  "tightforce_pr": {
+   "total": 326.39,
+   "fock": 215.52,
+   "force_part": 48.01999999999998,
+   "nscf": 32,
+   "images": 27,
+   "energy": -1101.8414672842528,
+   "force_err": 1.1959999999915094e-07
+  }
+ }
+]

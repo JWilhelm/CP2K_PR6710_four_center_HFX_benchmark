@@ -1,0 +1,19 @@
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/      Section PRINT should not repeat , File: 'run.inp', Line: 48,    *
+ *    |                          Column: , Chunk: <&PRINT>                     *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                               input/input_parsing.F:112 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            4 section_vals_parse
+            3 section_vals_parse
+            2 section_vals_parse
+            1 read_input

@@ -1,0 +1,60 @@
+[
+ {
+  "test": "admm-4__MD-1",
+  "ref_master_vs_pr_force": 0.0,
+  "force_err_master": 6.04000000015148e-08,
+  "force_err_pr": 3.190000000263815e-08
+ },
+ {
+  "test": "hfx-periodic__H2O-trunc-auto-md",
+  "ref_master_vs_pr_force": 3.688841000000003e-14,
+  "force_err_master": 3.773000000067972e-07,
+  "force_err_pr": 2.6409000000032767e-06
+ },
+ {
+  "test": "hfx-stress__ch4-admm",
+  "stress_ref": -71070.2901001,
+  "stress_err_master": -6.182446999999229,
+  "stress_err_pr": -3.3425066000054358
+ },
+ {
+  "test": "hfx-stress__h2o",
+  "stress_ref": 126297.521583,
+  "stress_err_master": -0.014539999989210628,
+  "stress_err_pr": -0.024114999992889352
+ },
+ {
+  "test": "mp2-admm-grad__H2O_grad_admm",
+  "ref_master_vs_pr_force": 1.1000000018726607e-13,
+  "force_err_master": 1.0213099999999836e-06,
+  "force_err_pr": 0.00010853751000000026
+ },
+ {
+  "test": "mp2-grad-1__H2O_grad_gpw",
+  "ref_master_vs_pr_force": 1.5701580000000532e-13,
+  "force_err_master": 8.200000001234997e-08,
+  "force_err_pr": 4.165350000000234e-05
+ },
+ {
+  "test": "mp2-lr-stress__CH_mp2_lr",
+  "stress_ref": -57814.1275238,
+  "stress_err_master": 2.0907779000044684,
+  "stress_err_pr": -66.11029669999698
+ },
+ {
+  "test": "ri-laplace-mp2-cubic-2__H2O_dh_stress",
+  "stress_ref": -106029.657797,
+  "stress_err_master": 1.0842180000036024,
+  "stress_err_pr": -9.649411999998847
+ },
+ {
+  "test": "ri-rpa-grad__RI_RPA_grad_MP2_H2O",
+  "ref_master_vs_pr_force": 1.4147599999995924e-13,
+  "force_err_master": 2.419999999836442e-07,
+  "force_err_pr": 4.371799999999815e-05
+ },
+ {
+  "test": "tddfpt-force-3__h2o_f23",
+  "force_master_vs_pr": 7.82000000032479e-08
+ }
+]
